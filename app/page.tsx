@@ -363,20 +363,20 @@ export default function JeologWebsite() {
   }
 
   const NavigationComponent = () => (
-    <nav className="bg-white/95 backdrop-blur-md text-slate-800 sticky top-0 z-50 shadow-lg border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="bg-slate-800 backdrop-blur-md text-white top-0 z-50 border-b border-slate-700">
+      <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-7">
         <div className="flex justify-between items-center h-20">
-          <div className="flex items-center space-x-3">
+          <div className="flex items-center space-x-4">
             <img src="/logo.svg" alt="Jeolog Logo" className="w-12 h-12" />
             <div>
-              <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">
+              <span className="text-2xl font-bold bg-gradient-to-r from-white to-white/95 bg-clip-text text-transparent">
                 Jeolog
               </span>
-              <div className="text-xs text-slate-500 font-medium">TRANSPORTES</div>
+              <div className="text-xs text-white/95 font-medium">TRANSPORTES</div>
             </div>
           </div>
 
-          <div className="hidden lg:flex space-x-1">
+          <div className="hidden lg:flex space-x-4">
             {[
               { key: "home", label: "Início" },
               { key: "services", label: "Serviços" },
@@ -392,7 +392,7 @@ export default function JeologWebsite() {
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
                   activeSection === item.key
                     ? "bg-blue-600 text-white shadow-lg"
-                    : "text-slate-600 hover:text-blue-600 hover:bg-blue-50"
+                    : "text-white hover:text-blue-600 hover:bg-blue-50"
                 }`}
               >
                 {item.label}
@@ -400,10 +400,10 @@ export default function JeologWebsite() {
             ))}
           </div>
 
-          <div className="hidden lg:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-5">
             <div className="text-right">
-              <div className="text-xs text-slate-500">Fale Conosco</div>
-              <div className="text-sm font-bold text-blue-600">(62) 3412-8480</div>
+              <div className="text-xs text-white/95">Fale Conosco</div>
+              <div className="text-sm font-bold text-white-95">(62) 3412-8480</div>
             </div>
 
             {isLoggedIn ? (
