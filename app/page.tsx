@@ -1,14 +1,14 @@
 "use client"
 
-import { useState, useEffect } from "react"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
-import { Textarea } from "@/components/ui/textarea"
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Badge } from "@/components/ui/badge"
+import { useState, useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Badge } from "@/components/ui/badge";
 import {
   MapPin,
   Phone,
@@ -43,8 +43,10 @@ import {
   Eye,
   TrendingDown,
   TrendingUpIcon,
-} from "lucide-react"
-import FiliaisSection from "../src/components/sections/FiliaisSection"
+} from "lucide-react";
+import FiliaisSection from "../src/components/sections/FiliaisSection";
+import Image from "next/image";
+import Logo from "@/public/logo.svg"
 
 export default function JeologWebsite() {
   const [activeSection, setActiveSection] = useState("home")
@@ -367,7 +369,7 @@ export default function JeologWebsite() {
       <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-7">
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center space-x-4">
-            <img src="/logo.svg" alt="Jeolog Logo" className="w-12 h-12" />
+            <Image src={Logo} alt="Logo Jeolog" width={70} height={70} />
             <div>
               <span className="text-2xl font-bold bg-gradient-to-r from-white to-white/95 bg-clip-text text-transparent">
                 Jeolog
